@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winter Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Top Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" class="snowflake">
+                    <line x1="12" y1="2" x2="12" y2="22"></line>
+                    <line x1="12" y1="2" x2="15" y2="5"></line>
+                    <line x1="12" y1="2" x2="9" y2="5"></line>
+                    <line x1="12" y1="22" x2="15" y2="19"></line>
+                    <line x1="12" y1="22" x2="9" y2="19"></line>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <line x1="2" y1="12" x2="5" y2="9"></line>
+                    <line x1="2" y1="12" x2="5" y2="15"></line>
+                    <line x1="22" y1="12" x2="19" y2="9"></line>
+                    <line x1="22" y1="12" x2="19" y2="15"></line>
+                    <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+                    <line x1="4.93" y1="19.07" x2="19.07" y2="4.93"></line>
+                </svg>
+                <span>WINTER</span>
+            </div>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li class="active">
+                    <svg class="active-icon" width="12" height="12" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="2" x2="12" y2="22"></line>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+                        <line x1="4.93" y1="19.07" x2="19.07" y2="4.93"></line>
+                    </svg>
+                    <a href="#">HOME</a>
+                </li>
+                <li><a href="#gallery">GALLERY</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Winter Moments</h1>
+            <p>A COLLECTION OF FROZEN BEAUTY</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Filter Navigation -->
+        <div class="filter-nav">
+            <ul>
+                <li class="active"><a href="#" data-filter="all">ALL</a></li>
+                <li><a href="#" data-filter="landscape">LANDSCAPES</a></li>
+                <li><a href="#" data-filter="decoration">DECORATIONS</a></li>
+                <li><a href="#" data-filter="food">FOOD</a></li>
+                <li><a href="#" data-filter="family">FAMILY</a></li>
+            </ul>
+        </div>
+
+        <!-- Gallery Masonry -->
+        <section id="gallery" class="gallery-container">
+            <!-- LANDSCAPES -->
+            <div class="gallery-item landscape">
+                <img src="Assets/photo-1483728642387-6c3bdd6c93e5.jpg" alt="Mountain Snow">
+                <div class="gallery-overlay">
+                    <h2>Mountain Snow</h2>
+                    <p>LANDSCAPES</p>
+                </div>
+            </div>
+            <div class="gallery-item landscape">
+                <img src="Assets/photo-1491002052546-bf38f186af56.jpg" alt="Frozen Lake">
+                <div class="gallery-overlay">
+                    <h2>Frozen Lake</h2>
+                    <p>LANDSCAPES</p>
+                </div>
+            </div>
+            <div class="gallery-item landscape">
+                <img src="Assets/photo-1476820865390-c52aeebb9891.jpg" alt="Snowy path">
+                <div class="gallery-overlay">
+                    <h2>Snowy path</h2>
+                    <p>LANDSCAPES</p>
+                </div>
+            </div>
+            <div class="gallery-item landscape">
+                <img src="Assets/photo-1478131143081-80f7f84ca84d.jpg" alt="Winter Forest">
+                <div class="gallery-overlay">
+                    <h2>Winter Forest</h2>
+                    <p>LANDSCAPES</p>
+                </div>
+            </div>
+
+            <!-- DECORATIONS -->
+            <div class="gallery-item decoration">
+                <img src="Assets/photo-1512389142860-9c449e58a543.jpg" alt="ornament details">
+                <div class="gallery-overlay">
+                    <h2>Ornament Details</h2>
+                    <p>DECORATIONS</p>
+                </div>
+            </div>
+            <div class="gallery-item decoration">
+                <img src="Assets/photo-1543589077-47d81606c1bf.jpg" alt="Holiday Lights">
+                <div class="gallery-overlay">
+                    <h2>Holiday Lights</h2>
+                    <p>DECORATIONS</p>
+                </div>
+            </div>
+            <div class="gallery-item decoration">
+                <img src="Assets/photo-1512909006721-3d6018887383.jpg" alt="Gift Wrapping">
+                <div class="gallery-overlay">
+                    <h2>Gift Wrapping</h2>
+                    <p>DECORATIONS</p>
+                </div>
+            </div>
+
+            <!-- FOOD -->
+            <div class="gallery-item food">
+                <img src="Assets/photo-1542990253-0d0f5be5f0ed.jpg" alt="Winter Warmth">
+                <div class="gallery-overlay">
+                    <h2>Hot Chocolate</h2>
+                    <p>FOOD</p>
+                </div>
+            </div>
+            <div class="gallery-item food">
+                <img src="Assets/photo-1514517521153-1be72277b32f.jpg" alt="Festive Treats">
+                <div class="gallery-overlay">
+                    <h2>Festive Treats</h2>
+                    <p>FOOD</p>
+                </div>
+            </div>
+            <div class="gallery-item food">
+                <img src="Assets/photo-1514517220017-8ce97a34a7b6.jpg" alt="Cozy drinks">
+                <div class="gallery-overlay">
+                    <h2>Cozy drinks</h2>
+                    <p>FOOD</p>
+                </div>
+            </div>
+
+            <!-- FAMILY -->
+            <div class="gallery-item family">
+                <img src="Assets/photo-1511988617509-a57c8a288659.jpg" alt="Family joy">
+                <div class="gallery-overlay">
+                    <h2>Family joy</h2>
+                    <p>FAMILY</p>
+                </div>
+            </div>
+            <div class="gallery-item family">
+                <img src="Assets/photo-1544776193-352d25ca82cd.jpg" alt="Winter Together">
+                <div class="gallery-overlay">
+                    <h2>Winter Together</h2>
+                    <p>FAMILY</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <h2>About</h2>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Capturing the serene beauty of winter landscapes has been my passion for over a decade. Each
+                        photograph tells a story of frozen moments, quiet snowfalls, and the peaceful stillness that
+                        blankets the world during the coldest months.</p>
+                    <p>From the majestic mountain peaks covered in pristine snow to intimate family moments wrapped in
+                        winter warmth, my work celebrates the unique beauty that this season brings. Through my lens, I
+                        aim to preserve the fleeting magic of winter—the way light dances on ice crystals, the cozy
+                        comfort of holiday gatherings, and the breathtaking landscapes transformed by snow.</p>
+                    <p>My photography has been featured in various publications and exhibitions, and I continue to
+                        explore new ways to capture the essence of winter's wonder.</p>
+                </div>
+
+                <div class="about-image-stats">
+                    <img src="Assets/photo-1452802447250-470a88ac82bc.jpg" alt="About Photographer">
+                    <div class="stats-container">
+                        <div class="stat-box">
+                            <h3>10+</h3>
+                            <p>YEARS<br>EXPERIENCE</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>500+</h3>
+                            <p>PHOTOS<br>CAPTURED</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2>Get in Touch</h2>
+            <p class="contact-sub">Let's work together to capture your winter moments</p>
+
+            <div class="contact-form-container">
+                <form action="#" method="POST" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">NAME</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">MESSAGE</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">SEND MESSAGE</button>
+                </form>
+            </div>
+
+            <div class="contact-info">
+                <div class="info-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <span>hello@winterportfolio.com</span>
+                </div>
+                <div class="info-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                        </path>
+                    </svg>
+                    <span>+1 (555) 123-4567</span>
+                </div>
+                <div class="info-item">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <span>Colorado, USA</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterLinks = document.querySelectorAll('.filter-nav a');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            filterLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+
+                    // Remove active class from all links
+                    document.querySelector('.filter-nav li.active').classList.remove('active');
+
+                    // Add active class to clicked link
+                    link.parentElement.classList.add('active');
+
+                    // Get filter value
+                    const filter = link.getAttribute('data-filter');
+
+                    // Filter items
+                    galleryItems.forEach(item => {
+                        if (filter === 'all' || item.classList.contains(filter)) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Hero Slideshow
+            const heroPictures = [
+                "Assets/photo-1478131143081-80f7f84ca84d.jpg",
+                "Assets/photo-1483728642387-6c3bdd6c93e5.jpg",
+                "Assets/photo-1514517521153-1be72277b32f.jpg",
+                "Assets/photo-1512389142860-9c449e58a543.jpg",
+                "Assets/photo-1452802447250-470a88ac82bc.jpg",
+                "Assets/photo-1543589077-47d81606c1bf.jpg",
+                "Assets/photo-1514517220017-8ce97a34a7b6.jpg",
+                "Assets/photo-1476820865390-c52aeebb9891.jpg",
+                "Assets/photo-1511988617509-a57c8a288659.jpg",
+                "Assets/photo-1542990253-0d0f5be5f0ed.jpg",
+                "Assets/photo-1491002052546-bf38f186af56.jpg",
+                "Assets/photo-1512909006721-3d6018887383.jpg"
+            ];
+            
+            const hero = document.querySelector('.hero');
+            if (hero) {
+                const slideshow = document.createElement('div');
+                slideshow.className = 'hero-slideshow';
+                
+                heroPictures.forEach((src, index) => {
+                    const slide = document.createElement('div');
+                    slide.className = 'hero-slide';
+                    if (index === 0) slide.classList.add('active');
+                    slide.style.backgroundImage = `url('${src}')`;
+                    slideshow.appendChild(slide);
+                });
+                
+                hero.insertBefore(slideshow, hero.firstChild);
+                
+                let currentSlide = 0;
+                const slides = slideshow.querySelectorAll('.hero-slide');
+                setInterval(() => {
+                    slides[currentSlide].classList.remove('active');
+                    currentSlide = (currentSlide + 1) % slides.length;
+                    slides[currentSlide].classList.add('active');
+                }, 4000); // Crossfade every 4 seconds
+            }
+        });
+    </script>
+</body>
+
+</html>
